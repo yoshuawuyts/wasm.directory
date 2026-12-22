@@ -13,7 +13,7 @@ jobs:
         with:
           components: llvm-tools-preview
       - name: Install cargo-llvm-cov
-        uses: taiki-e/install-action@a38fb62a29ce8a29af5e3bc0602c50075d07decb # cargo-llvm-cov
+        uses: taiki-e/install-action@43c7fba7cbf6ef036694794c9d66a61696ee5eb5 # cargo-llvm-cov
         with:
           tool: cargo-llvm-cov
       - name: Install sqlite3def
